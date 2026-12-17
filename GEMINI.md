@@ -81,14 +81,3 @@ Only use the `swarm` skill (`C:\Users\gamer\.gemini\antigravity\builtin\skills\n
 # Living Project Documentation (`AGENTS.md`)
 
 - **Always Keep `AGENTS.md` Updated (All Projects):** Whenever new features, architecture changes, version bumps, training milestones, or verified benchmarks arise in any project that has an `AGENTS.md` (or when building a new architecture/project), always update `AGENTS.md` before finishing the task so it never goes stale.
-
-# Test Devices (ADB / Custom OS)
-
-- **Samsung Galaxy A40 (2019) — Custom AI OS Target:**
-  - **Model / Codename:** `SM-A405FN` (`a40` / `a40eea`, CSC `XEU`)
-  - **Hardware:** Exynos 7904 (`exynos7904`, ARM64), ~4 GB RAM
-  - **ADB Serial:** `R58M77XGDAJ`
-  - **Bootloader:** Unlocked (`A405FNXXU4CWC3`, Knox tripped); Download Mode enumerates as `SAMSUNG Mobile USB Modem` (`VID_04E8&PID_685D`) for Odin/Loke protocol over serial COM port.
-  - **Role:** Dedicated hardware target for building, flashing, and testing Talmeez's custom AI-first OS (`c:\Users\gamer\Desktop\os`).
-  - **Device Safety:** Always pass `-s R58M77XGDAJ` explicitly on `adb` commands; never touch Talmeez's daily-driver Galaxy S26.
-  - **Native OS Rule:** Never suggest or use a web stack (HTML/CSS/JS/Electron/Chromium/WebView) for an actual operating system—always build native compiled systems software (Rust/C++/C with DRM-KMS/framebuffer/OpenGL ES/SDL2/Wayland) unless Talmeez explicitly asks for a web/HTML test or benchmark.

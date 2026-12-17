@@ -36,4 +36,3 @@ curl -fsSL https://raw.githubusercontent.com/TerminalDev-1/my-personal-gemini.md
 5. **QA & Strict Visual QA Integrity**: Mandatory functional QA and strict screenshot/visual polish checks before shipping.
 6. **User Profile & Communication Preferences**: Addressing Talmeez, copyright attribution to Talmeez Ahmad, plain-English pairings for code and ML math, and roast/teardown style.
 7. **Git Commit Attribution & Living `AGENTS.md`**: `Assisted-by` / `Co-authored-by` trailers, GitHub topic tags, and keeping `AGENTS.md` updated in every project.
-8. **Test Devices (ADB / Custom OS)**: Dedicated Galaxy A40 (`SM-A405FN`, serial `R58M77XGDAJ`) safety and native OS rules.
